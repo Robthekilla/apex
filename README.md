@@ -1,5 +1,3 @@
-# Nika Read Only
-
 
 - As of Season 23, for QEMU/KVM (formerly for Proton).
 
